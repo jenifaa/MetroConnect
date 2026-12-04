@@ -152,7 +152,7 @@ function PostManagement() {
           </CardContent>
         </Card>
       ) : (
-        <div className="grid gap-6">
+        <div className="grid grid-cols-3 gap-6">
           {posts.map((post) => {
             const postId = post?._id || post?.id;
 
